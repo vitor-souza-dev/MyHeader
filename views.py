@@ -1,10 +1,11 @@
 from main import app
+from flask import render_template
 
 # rotas
 
 @app.route("/")
 def homepage():
-        return "<p>Homepage</p>"
+        return render_template("index.html")
 @app.route("/jpeg")
 def jpegpage():
         return "<p>Pagina para o Jpeg</p>"
